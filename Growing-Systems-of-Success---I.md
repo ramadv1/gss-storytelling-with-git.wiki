@@ -27,3 +27,5 @@ Michael Josefowicz
 Alex Lavigne-Gagnon
 Phil Shepherd
 Andrew Bindon
+
+https://user-images.githubusercontent.com/40737375/42421507-b8e983c8-82a4-11e8-894d-0f8a84827355.png
