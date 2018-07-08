@@ -1,12 +1,18 @@
 Participating in the Ecology of Systems Thinking (EoST) and other networks has grown our systems of success.  Some of the impacts are unexpected!  We are now designing our learning process through interactions with our thinking partners!
 
+**Macro-project**
+Our son, Ananth Raghunandan, will be starting a program in August.  He will be learning Anatomy and Physiology in his first year.  We are experimenting with a learning process and intend to implement a system and practices in July.  Implementing a learning system and practices is a long-term macro-project that will be continuously refined and applied to other settingss.
+
 **Our Thinking Partners:**
 
-Yves Muya-Benda
-Michael Josefowicz
-Alex Lavigne-Gagnon
-Phil Shepherd
-Andrew Bindon
+I did not set out to grow connections to develop a learning process and tools for Anatomy and Physiology.  However, conversations with our thinking partners is informing the development of our process.  I started making these **connections** while I was writing the Growing Systems of Success(GSS) book. As we continue our journey, we continue to engage our thinking partners in different ways.
+
+Yves Muya-Benda: learning by immersion, github, learning programming/technical disciplines, learning languages
+Idania Cater: note-taking, memorization, quizlet
+Michael Josefowicz: organizing learning by macro, micro, and nano projects
+Alex Lavigne-Gagnon: documentation, reference cards 
+Phil Shepherd: Thortspace
+Andrew Bindon: Thortspace
 
 ![Growing Systems of Success](https://user-images.githubusercontent.com/40737375/42421507-b8e983c8-82a4-11e8-894d-0f8a84827355.png)
 
