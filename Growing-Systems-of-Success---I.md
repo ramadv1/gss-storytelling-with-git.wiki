@@ -1,5 +1,9 @@
 Participating in the Ecology of Systems Thinking (EoST) and other networks has grown our systems of success.  Some of the impacts are unexpected!  We are now designing our learning process through interactions with our thinking partners!
 
+Being in networks grows our **connections** and has lasting impact on who we are and what we do.  While this point may seem obvious, the Growing Systems of Success (GSS) canvas has many inter-related components that tell a story of what we can do to grow connections, and to increase the impact of networks.  These elements will be considered in later posts.
+
+The purpose of my first post is present a snapshot of where we have arrived through ongoing conversations over the last two years.
+
 **Macro-project**
 Our son, Ananth Raghunandan, will be starting a program in August.  He will be learning Anatomy and Physiology in his first year.  We are experimenting with a learning process and intend to implement a system and practices in July.  Implementing a learning system and practices is a long-term macro-project that will be continuously refined and applied to other settingss.
 
